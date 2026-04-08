@@ -1,0 +1,7 @@
+{
+  "name": "Scene Visualizer",
+  "version": "1.0.0",
+  "author": "your_name",
+  "description": "Convert scene text into 2D layout",
+  "main": "index.js"
+}
